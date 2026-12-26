@@ -1,7 +1,7 @@
 #include "Array.hpp"
 #include <iostream>
 
-#define TYPE int_fast16_t
+#define TYPE int
 #define SIZE 5
 
 int main()
@@ -27,6 +27,6 @@ int main()
 
     for (size_t i = 0; i < a.size(); ++i)
         std::cout << "A: " << a[i] << "\n";
-    
+
     return 0;
 }
